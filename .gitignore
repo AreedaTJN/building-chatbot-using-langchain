@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Virtual env
+.venv/
+venv/
+
+# IDE / OS
+.vscode/
+.DS_Store
+
+# Secrets / env
+.env
+.env.*
+
+# ML artifacts (กันไฟล์ใหญ่ขึ้น git; ถ้าต้องการเก็บ ให้ลบบรรทัดเหล่านี้)
+models/
+*.pkl
+*.h5
+*.pt
+*.bin
+*.onnx
+*.dll
+*.whl
+*.zip
+*.tar.gz
+"@
