@@ -10,6 +10,8 @@
 - [✨ Features](#features)
 - [📂 Project Structure](#project-structure)
 - [🛠️ Technologies Used](#technologies-used)
+- [⚙️ Installation](#installation)
+- [✉️ Contact](#contact)
 
 ## About The Project
 This project implements a browser-based chatbot backed by a modern LLM. It showcases:
@@ -41,8 +43,7 @@ This project implements a browser-based chatbot backed by a modern LLM. It showc
 - Templating: Jinja2
 - Env: python-dotenv
 
-### Installation
-
+## Installation
 1. **Clone the repository:**
    ```sh
    git clone https://github.com/AreedaTJN/building-chatbot-using-langchain.git
@@ -56,6 +57,9 @@ This project implements a browser-based chatbot backed by a modern LLM. It showc
    ```sh
    python app.py
    ```
-
-
    
+## Contact
+Areeda Thingjana  
+📧 Email: [areeda.th@gmail.com](mailto:areeda.th@gmail.com)  
+💻 GitHub: [AreedaTJN](https://github.com/AreedaTJN)  
+🔗 LinkedIn: [Areeda Thingjana](https://www.linkedin.com/in/areeda-thingjana-89a115337/)
