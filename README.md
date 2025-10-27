@@ -18,13 +18,12 @@ This project implements a browser-based chatbot backed by a modern LLM. It showc
 - LLM integration via LangChain’s ChatGoogleGenerativeAI (Gemini 2.5 Flash)
 - Clean service architecture (web routing, prompt orchestration, persistence)
 - Multi-chat sessions persisted in SQLite
-- A simple UI (Jinja2 + CSS Flexbox) that’s easy to extend to AJAX/streaming/RAG
+- A simple UI (Jinja2 + CSS Flexbox)
 
 ## Features
 - Multiple chat rooms (create/view), each with chronological user/AI messages
 - Server-side prompting with safety and style constraints
 - SQLite persistence with simple relational schema
-- Ready for RAG and vector DB add-ons
 
 ## Project Structure
 ```
